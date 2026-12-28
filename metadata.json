@@ -1,0 +1,6 @@
+{
+  "name": "CareerPath Family",
+  "description": "Bilingual (Tamil & English) student and parent career counselling platform for vocational education, course comparison, institute discovery, scholarship guidance, and family discussions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
